@@ -4,6 +4,9 @@ A two-panel file manager for the V20-MBC running DOS 2.11 with a VT100
 terminal. The interface uses an 80-column, 24-row display and DOS 8.3
 file names.
 
+<img width="1077" height="777" alt="grafik" src="https://github.com/user-attachments/assets/18f9d22b-f01b-4f89-9f93-b9e77f582ed7" />
+
+
 ## Features
 
 - Two independent directory panels with drive and path navigation
