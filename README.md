@@ -6,6 +6,9 @@ file names.
 
 <img width="1077" height="777" alt="grafik" src="https://github.com/user-attachments/assets/18f9d22b-f01b-4f89-9f93-b9e77f582ed7" />
 
+## Turbo Pascal 3.0
+
+Turbo Pascal 3.0, DOS 2.11 /  Ready for V20-MBC with VT100 Terminal
 
 ## Features
 
